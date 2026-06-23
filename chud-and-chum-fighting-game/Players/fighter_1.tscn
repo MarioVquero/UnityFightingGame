@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://covskad77nagv"]
+
+[ext_resource type="PackedScene" uid="uid://cgumuhuscd61a" path="res://Models/FishCreatureWithTextures/Models/BlueFishCreature.blend" id="1_trj1g"]
+[ext_resource type="PackedScene" uid="uid://djdwmo2e00tlp" path="res://Models/FishCreatureWithTextures/Models/YellowFishCreature.blend" id="2_oi4rw"]
+
+[node name="Fighter1" type="CharacterBody3D" unique_id=791534534]
+
+[node name="YellowFishCreature" parent="." unique_id=212601211 instance=ExtResource("2_oi4rw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.4355555, 0, 0)
+
+[node name="BlueFishCreature" parent="." unique_id=1820428144 instance=ExtResource("1_trj1g")]
